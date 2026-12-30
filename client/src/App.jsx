@@ -1,24 +1,21 @@
+import AnnouncementBar from "./components/layout/AnnouncementBar";
+import Navbar from "./components/layout/Navbar";
+import HeroSection from "./components/layout/HeroSection";
+import CategorySection from "./components/product/CategorySection";
+import FooterBenefits from "./components/layout/FooterBenefits";
+import Footer from "./components/layout/Footer";
+
 function App() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-white">
-      <div className="text-center space-y-4">
-        <h1 className="text-5xl font-bold tracking-tight">
-          Trend<span className="text-rose-500">Z</span>
-        </h1>
-
-        <p className="text-gray-500 text-lg">
-          Discover your style. Define your trend.
-        </p>
-
-        <p className="text-sm text-gray-400">
-          Your fashion destination is coming soon.
-        </p>
-
-        <button className="mt-4 px-3 py-4 bg-black text-white rounded-lg hover:bg-gray-500">
-          {" "}
-          Shop Now
-        </button>
-      </div>
+    <div className="min-h-screen flex flex-col bg-[#f5f2eb]">
+      <AnnouncementBar />
+      <Navbar />
+      <main className="flex-1">
+        <HeroSection />
+        <CategorySection />
+        <FooterBenefits />
+      </main>
+      <Footer />
     </div>
   );
 }
